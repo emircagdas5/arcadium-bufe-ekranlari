@@ -21,6 +21,11 @@
   .kutu { background:#fff; border-left:6px solid var(--sari); border-radius:10px; padding:18px 22px; }
   .kutu li { margin:6px 0; }
   @media (max-width:900px) { .ikili { grid-template-columns:1fr; } .ekran { grid-template-columns:1fr; } }
+  .sayfalar { grid-column: 1 / -1; display:grid; gap:18px; margin-top:6px; padding-top:18px; border-top:1px solid #eee; }
+  .sayfalar.s2 { grid-template-columns: 1fr 1fr; } .sayfalar.s3 { grid-template-columns: 1fr 1fr 1fr; }
+  .sayfalar figure { margin:0; } .sayfalar figcaption { font-size:15px; color:#555; margin-top:6px; }
+  .sayfalar figcaption b { color:#1d1d1f; }
+  @media (max-width:900px) { .sayfalar.s2, .sayfalar.s3 { grid-template-columns: 1fr; } }
 </style></head>
 <body>
 <header>
@@ -50,7 +55,8 @@
         <p class="neden">Mısır alan kişiyi bir üst boya ve menüye yönlendirir.</p>
         <p class="dosya">Ekrana yüklenecek tam kaliteli dosya (Drive): <code>Ekran-1_Boy-buyut-ve-menuye-cevir.mp4</code> · 22 sn, kendini tekrar eder</p>
       </div>
-      <video src="videolar/Ekran-1_Boy-buyut-ve-menuye-cevir.mp4" autoplay muted loop playsinline></video>
+      <video src="videolar/Ekran-1_Boy-buyut-ve-menuye-cevir.mp4" poster="kapak/Ekran-1_Boy-buyut-ve-menuye-cevir.jpg" preload="metadata" autoplay muted loop playsinline></video>
+      <div class="sayfalar s2"><figure><video src="sayfalar/e1a-merdiven.mp4" poster="kapak/e1a-merdiven.jpg" preload="metadata" autoplay muted loop playsinline></video><figcaption><b>Sayfa 1</b> · Boyunu büyüt</figcaption></figure><figure><video src="sayfalar/e1b-menuye-cevir.mp4" poster="kapak/e1b-menuye-cevir.jpg" preload="metadata" autoplay muted loop playsinline></video><figcaption><b>Sayfa 2</b> · Menüye çevir</figcaption></figure></div>
     </section>
     <section class="ekran">
       <div class="no">2</div>
@@ -60,7 +66,7 @@
         <p class="neden">Bütün seçenekler tek bakışta; menüler en üstte durur, karar kolaylaşır.</p>
         <p class="dosya">Ekrana yüklenecek tam kaliteli dosya (Drive): <code>Ekran-2_Fiyat-listesi.mp4</code> · 24 sn, kendini tekrar eder</p>
       </div>
-      <video src="videolar/Ekran-2_Fiyat-listesi.mp4" autoplay muted loop playsinline></video>
+      <video src="videolar/Ekran-2_Fiyat-listesi.mp4" poster="kapak/Ekran-2_Fiyat-listesi.jpg" preload="metadata" autoplay muted loop playsinline></video>
     </section>
     <section class="ekran">
       <div class="no">3</div>
@@ -70,7 +76,8 @@
         <p class="neden">Çift ve ailelerin sepetini büyütür; şekerleme film boyunca ek satış getirir.</p>
         <p class="dosya">Ekrana yüklenecek tam kaliteli dosya (Drive): <code>Ekran-3_Ikili-Cocuk-Sekerleme.mp4</code> · 30 sn, kendini tekrar eder</p>
       </div>
-      <video src="videolar/Ekran-3_Ikili-Cocuk-Sekerleme.mp4" autoplay muted loop playsinline></video>
+      <video src="videolar/Ekran-3_Ikili-Cocuk-Sekerleme.mp4" poster="kapak/Ekran-3_Ikili-Cocuk-Sekerleme.jpg" preload="metadata" autoplay muted loop playsinline></video>
+      <div class="sayfalar s3"><figure><video src="sayfalar/e3a-ikili.mp4" poster="kapak/e3a-ikili.jpg" preload="metadata" autoplay muted loop playsinline></video><figcaption><b>Sayfa 1</b> · İkili Menü</figcaption></figure><figure><video src="sayfalar/e3b-cocuk.mp4" poster="kapak/e3b-cocuk.jpg" preload="metadata" autoplay muted loop playsinline></video><figcaption><b>Sayfa 2</b> · Çocuk Menüsü</figcaption></figure><figure><video src="sayfalar/e3c-sekerleme.mp4" poster="kapak/e3c-sekerleme.jpg" preload="metadata" autoplay muted loop playsinline></video><figcaption><b>Sayfa 3</b> · Şekerleme</figcaption></figure></div>
     </section>
     <section class="ekran">
       <div class="no">4</div>
@@ -80,7 +87,8 @@
         <p class="neden">Arkadaş gruplarına; büyük paket diğer menüleri makul gösterir.</p>
         <p class="dosya">Ekrana yüklenecek tam kaliteli dosya (Drive): <code>Ekran-4_Uclu-Menu-ve-XXL.mp4</code> · 24 sn, kendini tekrar eder</p>
       </div>
-      <video src="videolar/Ekran-4_Uclu-Menu-ve-XXL.mp4" autoplay muted loop playsinline></video>
+      <video src="videolar/Ekran-4_Uclu-Menu-ve-XXL.mp4" poster="kapak/Ekran-4_Uclu-Menu-ve-XXL.jpg" preload="metadata" autoplay muted loop playsinline></video>
+      <div class="sayfalar s2"><figure><video src="sayfalar/e4a-uclu.mp4" poster="kapak/e4a-uclu.jpg" preload="metadata" autoplay muted loop playsinline></video><figcaption><b>Sayfa 1</b> · Üçlü Menü</figcaption></figure><figure><video src="sayfalar/e4b-xxl.mp4" poster="kapak/e4b-xxl.jpg" preload="metadata" autoplay muted loop playsinline></video><figcaption><b>Sayfa 2</b> · XXL mısır</figcaption></figure></div>
     </section>
     <section class="ekran">
       <div class="no">5</div>
@@ -90,7 +98,8 @@
         <p class="neden">Ortayı seçen kişiye küçük farkla büyüğü gösterir.</p>
         <p class="dosya">Ekrana yüklenecek tam kaliteli dosya (Drive): <code>Ekran-5_Orta-Menu-ve-Buyuge-gec.mp4</code> · 20 sn, kendini tekrar eder</p>
       </div>
-      <video src="videolar/Ekran-5_Orta-Menu-ve-Buyuge-gec.mp4" autoplay muted loop playsinline></video>
+      <video src="videolar/Ekran-5_Orta-Menu-ve-Buyuge-gec.mp4" poster="kapak/Ekran-5_Orta-Menu-ve-Buyuge-gec.jpg" preload="metadata" autoplay muted loop playsinline></video>
+      <div class="sayfalar s2"><figure><video src="sayfalar/e5a-orta.mp4" poster="kapak/e5a-orta.jpg" preload="metadata" autoplay muted loop playsinline></video><figcaption><b>Sayfa 1</b> · Orta Menü</figcaption></figure><figure><video src="sayfalar/e5b-buyuge-gec.mp4" poster="kapak/e5b-buyuge-gec.jpg" preload="metadata" autoplay muted loop playsinline></video><figcaption><b>Sayfa 2</b> · Büyüğe geç</figcaption></figure></div>
     </section>
     <section class="ekran">
       <div class="no">6</div>
@@ -100,7 +109,8 @@
         <p class="neden">Ek ürün: film arası ve film öncesi.</p>
         <p class="dosya">Ekrana yüklenecek tam kaliteli dosya (Drive): <code>Ekran-6_Dondurma-ve-Kahve.mp4</code> · 22 sn, kendini tekrar eder</p>
       </div>
-      <video src="videolar/Ekran-6_Dondurma-ve-Kahve.mp4" autoplay muted loop playsinline></video>
+      <video src="videolar/Ekran-6_Dondurma-ve-Kahve.mp4" poster="kapak/Ekran-6_Dondurma-ve-Kahve.jpg" preload="metadata" autoplay muted loop playsinline></video>
+      <div class="sayfalar s2"><figure><video src="sayfalar/e6a-dondurma.mp4" poster="kapak/e6a-dondurma.jpg" preload="metadata" autoplay muted loop playsinline></video><figcaption><b>Sayfa 1</b> · Dondurma</figcaption></figure><figure><video src="sayfalar/e6b-kahve.mp4" poster="kapak/e6b-kahve.jpg" preload="metadata" autoplay muted loop playsinline></video><figcaption><b>Sayfa 2</b> · Kahve</figcaption></figure></div>
     </section>
     <section class="ekran">
       <div class="no">7</div>
@@ -110,7 +120,8 @@
         <p class="neden">Ana menü ve yanına ek ürün.</p>
         <p class="dosya">Ekrana yüklenecek tam kaliteli dosya (Drive): <code>Ekran-7_Buyuk-Menu-ve-Nachos.mp4</code> · 25 sn, kendini tekrar eder</p>
       </div>
-      <video src="videolar/Ekran-7_Buyuk-Menu-ve-Nachos.mp4" autoplay muted loop playsinline></video>
+      <video src="videolar/Ekran-7_Buyuk-Menu-ve-Nachos.mp4" poster="kapak/Ekran-7_Buyuk-Menu-ve-Nachos.jpg" preload="metadata" autoplay muted loop playsinline></video>
+      <div class="sayfalar s2"><figure><video src="sayfalar/e7a-buyuk.mp4" poster="kapak/e7a-buyuk.jpg" preload="metadata" autoplay muted loop playsinline></video><figcaption><b>Sayfa 1</b> · Büyük Menü</figcaption></figure><figure><video src="sayfalar/nachos-logolu.mp4" poster="kapak/nachos-logolu.jpg" preload="metadata" autoplay muted loop playsinline></video><figcaption><b>Sayfa 2</b> · Yanına nachos</figcaption></figure></div>
     </section>
     <section class="ekran">
       <div class="no">8</div>
@@ -120,7 +131,7 @@
         <p class="neden">Bütün seçenekler tek bakışta.</p>
         <p class="dosya">Ekrana yüklenecek tam kaliteli dosya (Drive): <code>Ekran-8_Fiyat-listesi.mp4</code> · 24 sn, kendini tekrar eder</p>
       </div>
-      <video src="videolar/Ekran-8_Fiyat-listesi.mp4" autoplay muted loop playsinline></video>
+      <video src="videolar/Ekran-8_Fiyat-listesi.mp4" poster="kapak/Ekran-8_Fiyat-listesi.jpg" preload="metadata" autoplay muted loop playsinline></video>
     </section>
     <section class="ekran">
       <div class="no">9</div>
@@ -130,7 +141,8 @@
         <p class="neden">İçecek satışı; yalnız Coca-Cola ürünleri.</p>
         <p class="dosya">Ekrana yüklenecek tam kaliteli dosya (Drive): <code>Ekran-9_Icecekler.mp4</code> · 36 sn, kendini tekrar eder</p>
       </div>
-      <video src="videolar/Ekran-9_Icecekler.mp4" autoplay muted loop playsinline></video>
+      <video src="videolar/Ekran-9_Icecekler.mp4" poster="kapak/Ekran-9_Icecekler.jpg" preload="metadata" autoplay muted loop playsinline></video>
+      <div class="sayfalar s3"><figure><video src="sayfalar/e9a-coca-cola.mp4" poster="kapak/e9a-coca-cola.jpg" preload="metadata" autoplay muted loop playsinline></video><figcaption><b>Sayfa 1</b> · Coca-Cola</figcaption></figure><figure><video src="sayfalar/e9b-icecekler.mp4" poster="kapak/e9b-icecekler.jpg" preload="metadata" autoplay muted loop playsinline></video><figcaption><b>Sayfa 2</b> · Soğuk içecek</figcaption></figure><figure><video src="sayfalar/e9c-enerji.mp4" poster="kapak/e9c-enerji.jpg" preload="metadata" autoplay muted loop playsinline></video><figcaption><b>Sayfa 3</b> · Enerji ve su</figcaption></figure></div>
     </section>
 
   <h2>Ekranlara yükleme</h2>
