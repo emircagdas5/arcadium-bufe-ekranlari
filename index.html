@@ -29,138 +29,75 @@
   .ekran > *, .ikili > *, .sayfalar > * { min-width:0; }
   code { overflow-wrap:anywhere; word-break:break-word; }
   html, body { overflow-x:hidden; }
+  .cift { display:grid; grid-template-columns:1fr; gap:10px; } .cift img { width:100%; aspect-ratio:1062/900; object-fit:cover; border-radius:10px; display:block; }
+  .sayfalar figcaption span { display:block; color:#888; font-size:14px; }
 </style></head>
 <body>
 <header>
   <h1>Büfe ekranları</h1>
-  <p>Dokuz ekranın her biri için kendini tekrar eden bir video. Fotoğraflardaki numara, videonun hangi ekrana gideceğini gösterir. Her ekranda birden çok sayfa sırayla döner; yan yana ekranlar farklı anlarda değişir, büfede hep bir hareket olur.</p>
+  <p>Dört ekrana göre yeni düzen. Menü görselleri, gönderdiğiniz ürün çekimlerinden hazırlandı: ekrandaki kutu ve içecek, büfede verilen ürünün aynısı. Kırmızı tema ve fiyat listesi aynen duruyor.</p>
 </header>
 <main>
-  <h2>Hangi ekran hangi numara</h2>
-  <div class="ikili">
-    <img src="gorseller/Bufe-1-ekran-numaralari.jpg" alt="Büfe 1 ekran numaraları">
-    <img src="gorseller/Bufe-2-ekran-numaralari.jpg" alt="Büfe 2 ekran numaraları">
-  </div>
+  <h2>Ekranlar</h2>
 
-  <h2>Ekranlarda nasıl duracak</h2>
-  <div class="ikili">
-    <img src="gorseller/bufe1-A.jpg" alt="Büfe 1 önizleme"><img src="gorseller/bufe2-A.jpg" alt="Büfe 2 önizleme">
-    <img src="gorseller/bufe1-B.jpg" alt="Büfe 1 önizleme, ikinci sayfalar"><img src="gorseller/bufe2-B.jpg" alt="Büfe 2 önizleme, ikinci sayfalar">
-  </div>
-
-  <h2>Ekran ekran</h2>
-  
     <section class="ekran">
       <div class="no">1</div>
       <div class="bilgi">
-        <h3>Ekran 1 <span>Büfe 1</span></h3>
-        <p class="icerik">Boyunu büyüt (küçük, orta, büyük, XXL mısır fiyatları) ve Menüye çevir (orta mısır + Coca-Cola 265 ₺)</p>
-        <p class="neden">Mısır alan kişiyi bir üst boya ve menüye yönlendirir.</p>
-        <p class="dosya">Ekrana yüklenecek tam kaliteli dosya (Drive): <code>Ekran-1_Boy-buyut-ve-menuye-cevir.mp4</code> · 22 sn, kendini tekrar eder</p>
-      </div>
-      <video src="videolar/Ekran-1_Boy-buyut-ve-menuye-cevir.mp4" poster="kapak/Ekran-1_Boy-buyut-ve-menuye-cevir.jpg" preload="metadata" autoplay muted loop playsinline></video>
-      <div class="sayfalar s2"><figure><video src="sayfalar/e1a-merdiven.mp4" poster="kapak/e1a-merdiven.jpg" preload="metadata" autoplay muted loop playsinline></video><figcaption><b>Sayfa 1</b> · Boyunu büyüt</figcaption></figure><figure><video src="sayfalar/e1b-menuye-cevir.mp4" poster="kapak/e1b-menuye-cevir.jpg" preload="metadata" autoplay muted loop playsinline></video><figcaption><b>Sayfa 2</b> · Menüye çevir</figcaption></figure></div>
-    </section>
-    <section class="ekran">
-      <div class="no">2</div>
-      <div class="bilgi">
-        <h3>Ekran 2 <span>Büfe 1</span></h3>
-        <p class="icerik">Fiyat listesi: menüler en üstte, altında mısır, nachos, içecek, dondurma, şekerleme, çikolata</p>
-        <p class="neden">Bütün seçenekler tek bakışta; menüler en üstte durur, karar kolaylaşır.</p>
-        <p class="dosya">Ekrana yüklenecek tam kaliteli dosya (Drive): <code>Ekran-2_Fiyat-listesi.mp4</code> · 24 sn, kendini tekrar eder</p>
+        <h3>Fiyat listesi</h3>
+        <p class="icerik">Bütün ürünler ve fiyatlar, sabit ekran</p>
+        <p class="neden">Sırada bekleyen fiyatı buradan okur, kasada sormaz.</p>
+        <p class="dosya">Dosya: <code>Ekran-2_Fiyat-listesi.mp4</code> · 24 sn, kendini tekrar eder</p>
       </div>
       <video src="videolar/Ekran-2_Fiyat-listesi.mp4" poster="kapak/Ekran-2_Fiyat-listesi.jpg" preload="metadata" autoplay muted loop playsinline></video>
     </section>
+
+    <section class="ekran">
+      <div class="no">2</div>
+      <div class="bilgi">
+        <h3>Fragman</h3>
+        <p class="icerik">Vizyondaki ve gelecek filmlerin fragmanları</p>
+        <p class="neden">Bu ekran sizde; bizden dosya gitmiyor.</p>
+        <p class="dosya"></p>
+      </div>
+      <div></div>
+    </section>
+
     <section class="ekran">
       <div class="no">3</div>
       <div class="bilgi">
-        <h3>Ekran 3 <span>Büfe 1</span></h3>
-        <p class="icerik">İkili Menü 480 ₺, Çocuk Menüsü 215 ₺, Şekerleme</p>
-        <p class="neden">Çift ve ailelerin sepetini büyütür; şekerleme film boyunca ek satış getirir.</p>
-        <p class="dosya">Ekrana yüklenecek tam kaliteli dosya (Drive): <code>Ekran-3_Ikili-Cocuk-Sekerleme.mp4</code> · 30 sn, kendini tekrar eder</p>
+        <h3>Menü ekranı A</h3>
+        <p class="icerik">Büyük Menü 380 ₺, İkili Menü 480 ₺, Çocuk Menüsü 215 ₺ sırayla döner</p>
+        <p class="neden">En çok satan üç menü. Her sayfada tek menü, büyük ürün, büyük fiyat: uzaktan okunur, kasada vakit almaz.</p>
+        <p class="dosya">Dosya: <code>menu-ekrani-A_buyuk-ikili-cocuk.mp4</code> · 37 sn, kendini tekrar eder</p>
       </div>
-      <video src="videolar/Ekran-3_Ikili-Cocuk-Sekerleme.mp4" poster="kapak/Ekran-3_Ikili-Cocuk-Sekerleme.jpg" preload="metadata" autoplay muted loop playsinline></video>
-      <div class="sayfalar s3"><figure><video src="sayfalar/e3a-ikili.mp4" poster="kapak/e3a-ikili.jpg" preload="metadata" autoplay muted loop playsinline></video><figcaption><b>Sayfa 1</b> · İkili Menü</figcaption></figure><figure><video src="sayfalar/e3b-cocuk.mp4" poster="kapak/e3b-cocuk.jpg" preload="metadata" autoplay muted loop playsinline></video><figcaption><b>Sayfa 2</b> · Çocuk Menüsü</figcaption></figure><figure><video src="sayfalar/e3c-sekerleme.mp4" poster="kapak/e3c-sekerleme.jpg" preload="metadata" autoplay muted loop playsinline></video><figcaption><b>Sayfa 3</b> · Şekerleme</figcaption></figure></div>
+      <video src="videolar/Menu-ekrani-A.mp4" poster="kapak/Menu-ekrani-A.jpg" preload="metadata" autoplay muted loop playsinline></video>
     </section>
+
     <section class="ekran">
       <div class="no">4</div>
       <div class="bilgi">
-        <h3>Ekran 4 <span>Büfe 1</span></h3>
-        <p class="icerik">Üçlü Menü 690 ₺ ve XXL mısır 345 ₺</p>
-        <p class="neden">Arkadaş gruplarına; büyük paket diğer menüleri makul gösterir.</p>
-        <p class="dosya">Ekrana yüklenecek tam kaliteli dosya (Drive): <code>Ekran-4_Uclu-Menu-ve-XXL.mp4</code> · 24 sn, kendini tekrar eder</p>
+        <h3>Menü ekranı B</h3>
+        <p class="icerik">Aynı üç menü, bir sayfa kaydırılmış sırayla: İkili, Çocuk, Büyük</p>
+        <p class="neden">İki ekran aynı anda aynı menüyü göstermez; hangi kasada beklerse beklesin müşteri iki farklı menü görür.</p>
+        <p class="dosya">Dosya: <code>menu-ekrani-B_ikili-cocuk-buyuk.mp4</code> · 37 sn, kendini tekrar eder</p>
       </div>
-      <video src="videolar/Ekran-4_Uclu-Menu-ve-XXL.mp4" poster="kapak/Ekran-4_Uclu-Menu-ve-XXL.jpg" preload="metadata" autoplay muted loop playsinline></video>
-      <div class="sayfalar s2"><figure><video src="sayfalar/e4a-uclu.mp4" poster="kapak/e4a-uclu.jpg" preload="metadata" autoplay muted loop playsinline></video><figcaption><b>Sayfa 1</b> · Üçlü Menü</figcaption></figure><figure><video src="sayfalar/e4b-xxl.mp4" poster="kapak/e4b-xxl.jpg" preload="metadata" autoplay muted loop playsinline></video><figcaption><b>Sayfa 2</b> · XXL mısır</figcaption></figure></div>
-    </section>
-    <section class="ekran">
-      <div class="no">5</div>
-      <div class="bilgi">
-        <h3>Ekran 5 <span>Büfe 2</span></h3>
-        <p class="icerik">Orta Menü 265 ₺ ve Büyüğe geç (+115 ₺ ile Büyük Menü)</p>
-        <p class="neden">Ortayı seçen kişiye küçük farkla büyüğü gösterir.</p>
-        <p class="dosya">Ekrana yüklenecek tam kaliteli dosya (Drive): <code>Ekran-5_Orta-Menu-ve-Buyuge-gec.mp4</code> · 20 sn, kendini tekrar eder</p>
-      </div>
-      <video src="videolar/Ekran-5_Orta-Menu-ve-Buyuge-gec.mp4" poster="kapak/Ekran-5_Orta-Menu-ve-Buyuge-gec.jpg" preload="metadata" autoplay muted loop playsinline></video>
-      <div class="sayfalar s2"><figure><video src="sayfalar/e5a-orta.mp4" poster="kapak/e5a-orta.jpg" preload="metadata" autoplay muted loop playsinline></video><figcaption><b>Sayfa 1</b> · Orta Menü</figcaption></figure><figure><video src="sayfalar/e5b-buyuge-gec.mp4" poster="kapak/e5b-buyuge-gec.jpg" preload="metadata" autoplay muted loop playsinline></video><figcaption><b>Sayfa 2</b> · Büyüğe geç</figcaption></figure></div>
-    </section>
-    <section class="ekran">
-      <div class="no">6</div>
-      <div class="bilgi">
-        <h3>Ekran 6 <span>Büfe 2</span></h3>
-        <p class="icerik">Dondurma (Magnum 180 ₺, Cornetto 140 ₺) ve Kahve (Americano 180 ₺, Latte 200 ₺)</p>
-        <p class="neden">Ek ürün: film arası ve film öncesi.</p>
-        <p class="dosya">Ekrana yüklenecek tam kaliteli dosya (Drive): <code>Ekran-6_Dondurma-ve-Kahve.mp4</code> · 22 sn, kendini tekrar eder</p>
-      </div>
-      <video src="videolar/Ekran-6_Dondurma-ve-Kahve.mp4" poster="kapak/Ekran-6_Dondurma-ve-Kahve.jpg" preload="metadata" autoplay muted loop playsinline></video>
-      <div class="sayfalar s2"><figure><video src="sayfalar/e6a-dondurma.mp4" poster="kapak/e6a-dondurma.jpg" preload="metadata" autoplay muted loop playsinline></video><figcaption><b>Sayfa 1</b> · Dondurma</figcaption></figure><figure><video src="sayfalar/e6b-kahve.mp4" poster="kapak/e6b-kahve.jpg" preload="metadata" autoplay muted loop playsinline></video><figcaption><b>Sayfa 2</b> · Kahve</figcaption></figure></div>
-    </section>
-    <section class="ekran">
-      <div class="no">7</div>
-      <div class="bilgi">
-        <h3>Ekran 7 <span>Büfe 2</span></h3>
-        <p class="icerik">Büyük Menü 380 ₺ ve Yanına nachos (büyük 400 ₺, küçük 350 ₺)</p>
-        <p class="neden">Ana menü ve yanına ek ürün.</p>
-        <p class="dosya">Ekrana yüklenecek tam kaliteli dosya (Drive): <code>Ekran-7_Buyuk-Menu-ve-Nachos.mp4</code> · 25 sn, kendini tekrar eder</p>
-      </div>
-      <video src="videolar/Ekran-7_Buyuk-Menu-ve-Nachos.mp4" poster="kapak/Ekran-7_Buyuk-Menu-ve-Nachos.jpg" preload="metadata" autoplay muted loop playsinline></video>
-      <div class="sayfalar s2"><figure><video src="sayfalar/e7a-buyuk.mp4" poster="kapak/e7a-buyuk.jpg" preload="metadata" autoplay muted loop playsinline></video><figcaption><b>Sayfa 1</b> · Büyük Menü</figcaption></figure><figure><video src="sayfalar/nachos-logolu.mp4" poster="kapak/nachos-logolu.jpg" preload="metadata" autoplay muted loop playsinline></video><figcaption><b>Sayfa 2</b> · Yanına nachos</figcaption></figure></div>
-    </section>
-    <section class="ekran">
-      <div class="no">8</div>
-      <div class="bilgi">
-        <h3>Ekran 8 <span>Büfe 2</span></h3>
-        <p class="icerik">Fiyat listesi (2 numarayla aynı)</p>
-        <p class="neden">Bütün seçenekler tek bakışta.</p>
-        <p class="dosya">Ekrana yüklenecek tam kaliteli dosya (Drive): <code>Ekran-8_Fiyat-listesi.mp4</code> · 24 sn, kendini tekrar eder</p>
-      </div>
-      <video src="videolar/Ekran-8_Fiyat-listesi.mp4" poster="kapak/Ekran-8_Fiyat-listesi.jpg" preload="metadata" autoplay muted loop playsinline></video>
-    </section>
-    <section class="ekran">
-      <div class="no">9</div>
-      <div class="bilgi">
-        <h3>Ekran 9 <span>Büfe 2</span></h3>
-        <p class="icerik">Coca-Cola 115 ₺, soğuk içecekler (Fanta, Sprite, Zero) 115 ₺, enerji ve su (su 40 ₺, Monster 120 ₺, Powerade 150 ₺, Burn 180 ₺)</p>
-        <p class="neden">İçecek satışı; yalnız Coca-Cola ürünleri.</p>
-        <p class="dosya">Ekrana yüklenecek tam kaliteli dosya (Drive): <code>Ekran-9_Icecekler.mp4</code> · 36 sn, kendini tekrar eder</p>
-      </div>
-      <video src="videolar/Ekran-9_Icecekler.mp4" poster="kapak/Ekran-9_Icecekler.jpg" preload="metadata" autoplay muted loop playsinline></video>
-      <div class="sayfalar s3"><figure><video src="sayfalar/e9a-coca-cola.mp4" poster="kapak/e9a-coca-cola.jpg" preload="metadata" autoplay muted loop playsinline></video><figcaption><b>Sayfa 1</b> · Coca-Cola</figcaption></figure><figure><video src="sayfalar/e9b-icecekler.mp4" poster="kapak/e9b-icecekler.jpg" preload="metadata" autoplay muted loop playsinline></video><figcaption><b>Sayfa 2</b> · Soğuk içecek</figcaption></figure><figure><video src="sayfalar/e9c-enerji.mp4" poster="kapak/e9c-enerji.jpg" preload="metadata" autoplay muted loop playsinline></video><figcaption><b>Sayfa 3</b> · Enerji ve su</figcaption></figure></div>
+      <video src="videolar/Menu-ekrani-B.mp4" poster="kapak/Menu-ekrani-B.jpg" preload="metadata" autoplay muted loop playsinline></video>
     </section>
 
-  <h2>Ekranlara yükleme</h2>
-  <div class="kutu"><ul>
-    <li>Her ekrana kendi numaralı dosyası gider (örneğin 7 numaralı ekrana <code>Ekran-7_Buyuk-Menu-ve-Nachos.mp4</code>).</li>
-    <li>USB'den oynatırken tekrar (döngü) ayarını açın; video kendini kesintisiz tekrar eder.</li>
-    <li>Bir ekran büyük dosyayı açmazsa <code>videolar/yedek-kucuk-boy</code> klasöründeki aynı numaralı dosyayı kullanın.</li>
-  </ul></div>
+  <h2>Çekimleriniz ve ekrandaki hâli</h2>
+  <div class="sayfalar s3" style="border-top:0;padding-top:0">
+    <figure><div class="cift"><img src="gorseller/cekim-buyuk.jpg" alt="Büfede çekilen ürün"><video src="sayfalar/buyuk-menu.mp4" poster="kapak/buyuk-menu.jpg" preload="metadata" autoplay muted loop playsinline></video></div><figcaption><b>Büyük Menü</b> · Büyük mısır + 2 Coca-Cola, 380 ₺<span>Üstte sizin çekiminiz, altta ekrandaki hâli</span></figcaption></figure>
+    <figure><div class="cift"><img src="gorseller/cekim-ikili.jpg" alt="Büfede çekilen ürün"><video src="sayfalar/ikili-menu.mp4" poster="kapak/ikili-menu.jpg" preload="metadata" autoplay muted loop playsinline></video></div><figcaption><b>İkili Menü</b> · 2 orta mısır + 2 Coca-Cola, 480 ₺<span>Üstte sizin çekiminiz, altta ekrandaki hâli</span></figcaption></figure>
+    <figure><div class="cift"><img src="gorseller/cekim-cocuk.jpg" alt="Büfede çekilen ürün"><video src="sayfalar/cocuk-menusu.mp4" poster="kapak/cocuk-menusu.jpg" preload="metadata" autoplay muted loop playsinline></video></div><figcaption><b>Çocuk Menüsü</b> · Mısır + Cappy, 215 ₺<span>Üstte sizin çekiminiz, altta ekrandaki hâli</span></figcaption></figure>
+  </div>
 
-  <h2>Ekrana çıkmadan önce kontrol</h2>
+  <h2>Sizden beklediklerimiz</h2>
   <div class="kutu"><ul>
-    <li>Menü içerikleri ekranda şöyle yazıyor: Büyük Menü büyük mısır + 2 Coca-Cola; Orta Menü orta mısır + 1 Coca-Cola; İkili Menü 2 orta mısır + 2 Coca-Cola; Üçlü Menü 3 orta mısır + 3 Coca-Cola; Çocuk Menüsü küçük mısır + meyve suyu. Farklıysa bildirin, düzeltilir.</li>
-    <li>Kutu Coca-Cola 115 ₺ olarak yazıldı. Büyük Menü'deki "80 ₺ kazanç" ve diğer kazanç tutarları buna göre hesaplandı.</li>
-    <li>İki fiyat listesinin ayrıştığı ürünlerde yüksek fiyat kullanıldı (ör. Latte 200 ₺, Americano 180 ₺).</li>
-    <li>4 ve 6 numaralı ekranlar fotoğrafta kapalı görünüyor; çalıştıklarını kontrol edin.</li>
+    <li>Kutu Coca-Cola tek fiyatı 115 ₺ alındı; "80 ₺ kazanç" ve "120 ₺ kazanç" buna göre hesaplandı. Farklıysa bildirin, düzeltilir.</li>
+    <li>Çocuk Menüsü'ndeki mısırın boyu kutuda yazmıyor; ekranda yalnız "Mısır + Cappy" yazdık. Boyu yazılsın isterseniz söyleyin.</li>
+    <li>Nachos ve yanına içecek önerisi (Schweppes) sayfası için nachos ile içeceğin aynı şekilde çekimi gerekiyor. Gelince menü ekranlarına dördüncü sayfa olarak eklenir.</li>
+    <li>Menü ekranlarının ölçüsü önceki görsellerinizin oranına göre hazırlandı. Ekranlar değiştiyse ölçüyü ya da bir fotoğrafını gönderin.</li>
+    <li>Onayınızdan sonra tam kaliteli dosyalar Drive klasörüne yüklenir.</li>
   </ul></div>
 </main>
 </body></html>
